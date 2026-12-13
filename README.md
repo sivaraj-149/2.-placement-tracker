@@ -132,27 +132,27 @@ Open the URL displayed by Vite, usually:
 | PUT | `/api/applications/:id` | Update an existing application |
 | DELETE | `/api/applications/:id` | Delete an application |
 
-## CodeZero Development Experience
+## Code0 Development Experience
 
-CodeZero was used as an AI coding assistant during the development process.
+Code0 was used as an AI coding assistant during the development process.
 
 ### Activity 1: Rejected Applications Dashboard Statistic
 
-- Asked CodeZero to add a rejected applications statistic to the dashboard.
+- Asked Code0 to add a rejected applications statistic to the dashboard.
 - Reviewed the generated code changes.
 - Independently changed an application's status to Rejected.
 - Verified that the rejected applications count updated correctly.
 
 ### Activity 2: Delete Confirmation
 
-- Asked CodeZero to add a confirmation dialog before deleting an application.
+- Asked Code0 to add a confirmation dialog before deleting an application.
 - Reviewed the generated implementation.
 - Tested both Cancel and OK actions.
 - Verified that Cancel preserved the application and OK deleted it.
 
 ### Activity 3: Form Validation
 
-- Asked CodeZero to implement validation for company name and job role.
+- Asked Code0 to implement validation for company name and job role.
 - Added checks for empty and whitespace-only values.
 - Ensured leading and trailing spaces were removed.
 - Independently tested invalid inputs, valid inputs, and both Add and Edit operations.
