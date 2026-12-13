@@ -178,4 +178,20 @@ GitHub: https://github.com/sivaraj-149/2.-placement-tracker
 
 ## Author
 
+Siva raj J
+
 Developed as a MERN Stack project for a Software Developer assessment.
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Add Application
+![Add Application](screenshots/Add-application.png)
+
+### Application List
+![Application List](screenshots/Application-list.png)
+
+### Validation
+![Validation](screenshots/Validation.png)
